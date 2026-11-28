@@ -6,15 +6,21 @@
 my-mod/
   mod/
     eidos_mod.txt
+    a/...
+    eidos/...
     rules/...
-    (the rest of the mod folder)
+    (every other file of the mod folder)
   .github/workflows/release.yml
   README.md
   LICENSE
 ```
 
 The mod folder is the folder eidos loads (`docs/mods.md` in eidos), with its
-manifest. It can sit elsewhere in the repository; the workflow takes its
+manifest. A kenon project folder is a mod folder: copy all of it into
+`mod/`, including the game files in `a/` and the tables in `eidos/`. The
+release packs only this folder, so a file outside it is not in the mod.
+
+The mod folder can sit elsewhere in the repository; the workflow takes its
 path.
 
 The manifest needs a `description`; see [mod-json.md](mod-json.md) for the

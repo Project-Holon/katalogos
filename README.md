@@ -78,7 +78,8 @@ releases it as `<id>-v<version>`.
 
 ## Listing your mod
 
-1. Put the mod folder in a repository of your own and add the release
+1. Put the whole mod folder (for a kenon project, the project folder with
+   its `a/` files) in `mod/` in a repository of your own and add the release
    workflow ([docs/publishing.md](docs/publishing.md)). Pushing a tag such
    as `v1.0.0` then publishes `mod.bw` and `mod.json`.
 2. Open a pull request here adding one line to `index.json`:
