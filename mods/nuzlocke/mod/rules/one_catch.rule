@@ -6,4 +6,4 @@ rule one_catch on catch.attempt
     when setting.nuzlocke.shiny == 0 || event.shiny == 0
     when setting.nuzlocke.static == 0 || event.static == 0
     do refuse
-    do message "Not this area's first encounter: it cannot be caught."
+    do message "This is not the area's first encounter."

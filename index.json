@@ -1,7 +1,7 @@
 {
   "format": 1,
   "mods": [
-    { "mod": "nuzlocke", "version": "1.1.1" },
+    { "mod": "nuzlocke", "version": "1.1.2" },
     { "mod": "soul-link", "version": "1.1.1" },
     { "mod": "exp-share", "version": "1.0.1" },
     { "mod": "smart-trainers", "version": "0.3.1" },
