@@ -40,5 +40,5 @@ jobs:
             [ -f "$out/icon.png" ] && set -- "$@" "$out/icon.png"
             gh release create "$id-v$version" "$@" \
               --title "$name $version" --latest=false \
-              --notes "The official mod $name, version $version (mods/$id)."
+              --notes "The mod $name, version $version (mods/$id)."
           done < pending.txt
