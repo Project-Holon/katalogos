@@ -1,8 +1,0 @@
-name        = Pokémon Versão Branca (Português)
-description = Pokémon White in Portuguese: Elite dos Quatro Traduções' Versão Branca 1.0. Unofficial conversion. Needs Pokémon White.
-author      = Elite dos Quatro Traduções (converted by bryanalvesov-sys)
-version     = 1.0.1
-game        = white
-tags        = translation, portuguese, unofficial
-icon        = species 644
-link        = Pokémon Versão Branca | https://e4t.com.br/downloads/arquivo/20-pokemon-versao-branca/

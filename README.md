@@ -71,11 +71,15 @@ They are listed from their own repositories. Their version is Drayano's
 | [Volt White (Full)](https://github.com/OukilIl/volt-white-full) | Volt White 3.1, Full; Pokemon White |
 | [Volt White (Clean)](https://github.com/OukilIl/volt-white-clean) | Volt White 3.1, Clean; Pokemon White |
 
-## Translations
+### Translations
+
+Fan translations, converted into eidos mods. They are not the translators'
+own releases and they do not support them; their pages are linked in each
+mod's README.
 
 | Mod | What it is |
 |---|---|
-| [Pokémon Versão Branca](mods/versao-branca) | Pokémon White in Portuguese, translated by Elite dos Quatro Traduções; unofficial conversion by bryanalvesov-sys |
+| [Pokémon Versão Branca (Português)](https://github.com/OukilIl/versao-branca) | Pokémon White in Portuguese: Versão Branca 1.0 by Elite dos Quatro Traduções, converted by bryanalvesov-sys; Pokemon White |
 
 A new version of an official mod: raise `version` in its `mod/eidos_mod.txt`
 and in `index.json`, in the same pull request. Once it is on `main`, the

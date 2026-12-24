@@ -11,6 +11,6 @@
     { "repo": "OukilIl/blaze-black-clean" },
     { "repo": "OukilIl/volt-white-full" },
     { "repo": "OukilIl/volt-white-clean" },
-    { "mod": "versao-branca", "version": "1.0.1", "unofficial": true }
+    { "repo": "OukilIl/versao-branca" }
   ]
 }
