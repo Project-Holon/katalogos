@@ -14,6 +14,7 @@
     { "repo": "OukilIl/volt-white-full", "tags": ["rom hack", "difficulty"] },
     { "repo": "OukilIl/volt-white-clean", "tags": ["rom hack", "difficulty"] },
     { "repo": "OukilIl/versao-branca", "tags": ["translation"] },
-    { "repo": "lucasliet/versao-preta", "tags": ["translation"] }
+    { "repo": "lucasliet/versao-preta", "tags": ["translation"] },
+    { "repo": "DevRenamon-Alder/AEAS-Modpack" ["cosmetic", "shiny", "dream world"] }
   ]
 }
