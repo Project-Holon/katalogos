@@ -14,6 +14,7 @@
     { "repo": "OukilIl/volt-white-full", "tags": ["rom hack", "difficulty"] },
     { "repo": "OukilIl/volt-white-clean", "tags": ["rom hack", "difficulty"] },
     { "repo": "OukilIl/versao-branca", "tags": ["translation"] },
-    { "repo": "lucasliet/versao-preta", "tags": ["translation"] }
+    { "repo": "lucasliet/versao-preta", "tags": ["translation"] },
+    { "repo": "An1Enrique/BetterBWRedux", "tags": ["rom hack", "pokemon", "battle"] }
   ]
 }
